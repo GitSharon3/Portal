@@ -1,0 +1,13 @@
+# Root gitignore
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE
+.vscode/
+.idea/
+*.swp
+
+# Ignore temp files
+*.tmp
+*.temp

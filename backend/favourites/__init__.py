@@ -1,0 +1,1 @@
+# Favourites app initialization
